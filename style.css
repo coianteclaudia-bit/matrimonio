@@ -136,6 +136,7 @@ p+p{margin-top:12px}
 .contact{background:#fff;border-radius:8px;padding:22px 28px;min-width:230px;box-shadow:0 14px 36px -24px rgba(35,31,32,.5)}
 .contact h3{font-size:26px;color:var(--rosa)}
 .contact p{margin:2px 0 12px;opacity:.75}
+.contact .btn{margin-top:10px}
 
 /* storia */
 .story{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin:44px 0}

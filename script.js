@@ -101,7 +101,7 @@
 
     // contatti
     $("#contacts").innerHTML = S.contatti.map(c=>`
-      <div class="contact"><h3>${c.nome}</h3><p>${c.mostra}</p>
+      <div class="contact"><h3>${c.nome}</h3>
       <a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/${c.numero}?text=${enc(t("ui-wa-hello",{n:c.nome}))}">${t("ui-wa-btn")}</a></div>`).join("");
 
     // passa a trovarci (indirizzi solo su richiesta, via WhatsApp)

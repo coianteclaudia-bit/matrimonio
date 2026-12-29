@@ -6,9 +6,9 @@
   IT["title"] = document.title;
   const TITLES = { it: document.title, en: null };
   const enTitles = {
-    "arrivare.html": "Getting there and parking · Luca & Claudia",
+    "arrivare.html": "Travel & parking · Luca & Claudia",
     "chiesa.html": "The church · Luca & Claudia",
-    "cosa-vedere.html": "What to see nearby · Luca & Claudia",
+    "cosa-vedere.html": "Things to see nearby · Luca & Claudia",
   };
   const file = location.pathname.split("/").pop() || "";
   let lang = "it";

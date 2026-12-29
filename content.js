@@ -16,37 +16,37 @@ window.SITE = {
   cerimonia: {
     nome: "Chiesa di San Eligio de' Ferrari",
     indirizzo: "Via San Giovanni Decollato 9, Roma",
-    ora: { it: "11:00", en: "11:00 a.m." },
+    ora: { it: "11:00", en: "11 a.m." },
   },
   ricevimento: {
     nome: "Villa Fonte Nuova",
     indirizzo: "Via Valle dei Corsi 1, 00013 Fonte Nuova (RM)",
-    ora: { it: "Orario in arrivo", en: "Time to be confirmed" },
+    ora: { it: "Orario in arrivo", en: "Time TBC" },
   },
 
   // Programma (aggiungete o togliete righe quando sapete gli orari)
   programma: [
     { icona: "chiesa",
       it: { ora: "11:00", titolo: "Cerimonia", testo: "Ci diciamo di sì in chiesa. Ti chiediamo di arrivare in orario." },
-      en: { ora: "11:00 a.m.", titolo: "Ceremony", testo: "We say \"I do\" in church. Please arrive on time." } },
+      en: { ora: "11 a.m.", titolo: "Ceremony", testo: "We say \"I do\" in church. Please be on time!" } },
     { icona: "auto",
       it: { ora: "Dopo la cerimonia", titolo: "Trasferimento", testo: "Tutti in viaggio verso Villa Fonte Nuova." },
-      en: { ora: "After the ceremony", titolo: "Transfer", testo: "Everyone on the road to Villa Fonte Nuova." } },
+      en: { ora: "After the ceremony", titolo: "On to the venue", testo: "We all head over to Villa Fonte Nuova." } },
     { icona: "brindisi",
       it: { ora: "Da definire", titolo: "Aperitivo di benvenuto", testo: "Si brinda, si chiacchiera, si fanno le prime foto." },
-      en: { ora: "To be confirmed", titolo: "Welcome drinks", testo: "Cheers, chatting and the first photos." } },
+      en: { ora: "Time TBC", titolo: "Welcome drinks", testo: "Raise a glass, catch up with everyone and strike a pose for the first photos." } },
     { icona: "cena",
       it: { ora: "Da definire", titolo: "Pranzo", testo: "Un giro del mondo a tavola." },
-      en: { ora: "To be confirmed", titolo: "Lunch", testo: "A trip around the world at the table." } },
+      en: { ora: "Time TBC", titolo: "Lunch", testo: "A round-the-world trip, served at the table." } },
     { icona: "festa",
       it: { ora: "Da definire", titolo: "Festa", testo: "Si balla fino a quando le gambe reggono." },
-      en: { ora: "To be confirmed", titolo: "Party", testo: "We dance until our legs give up." } },
+      en: { ora: "Time TBC", titolo: "Party", testo: "We dance until our feet give up!" } },
   ],
 
-  // WhatsApp (solo cifre, con prefisso 39)
+  // WhatsApp (solo cifre, con prefisso 39). Il numero non compare scritto sul sito: serve solo ai bottoni WhatsApp.
   contatti: [
-    { nome: "Claudia", numero: "393809093954", mostra: "380 909 3954" },
-    { nome: "Luca", numero: "393663223435", mostra: "366 322 3435" },
+    { nome: "Claudia", numero: "393809093954" },
+    { nome: "Luca", numero: "393663223435" },
   ],
 
   // Google Form: uno italiano e uno inglese. Il sito apre quello giusto in base alla lingua.
@@ -57,8 +57,8 @@ window.SITE = {
 
   // Pullman da Raiano (se usate un form separato, incollatelo qui)
   pullmanFormUrl: "",
-  pullmanOra: { it: "tra le 8:00 e le 8:30 circa", en: "between 8:00 and 8:30 a.m. or so" },
-  pullmanNota: { it: "Ti scriveremo l'orario preciso non appena sarà definito.", en: "We'll write to you with the exact time as soon as it's set." },
+  pullmanOra: { it: "tra le 8:00 e le 8:30 circa", en: "around 8 to 8:30 a.m." },
+  pullmanNota: { it: "Ti scriveremo l'orario preciso non appena sarà definito.", en: "We'll send you the exact time as soon as it's confirmed." },
 
   // Regalo. Quando avete l'IBAN vero scrivetelo qui tra le virgolette (es. "IT60 X054 2811 1010 0000 0123 456").
   // Finché resta vuoto, il sito mostra "IBAN in arrivo".
