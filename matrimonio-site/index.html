@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Luca &amp; Claudia · 6 giugno 2027</title>
+<meta name="description" content="Il matrimonio di Luca e Claudia, 6 giugno 2027. Si parte per il viaggio più bello: tutte le info, l'RSVP e il pullman da Raiano. / Luca and Claudia's wedding, 6 June 2027.">
+<meta property="og:title" content="Luca & Claudia · 6 giugno 2027 · 6 June 2027">
+<meta property="og:description" content="Si parte per il viaggio più bello! / We're off on the best trip ever!">
+<meta property="og:image" content="assets/img/passeggiata.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="brand">L <i>&amp;</i> C</a>
+  <nav id="menu">
+    <a href="#info" data-i18n="nav-info">Info</a>
+    <a href="#pullman" data-i18n="nav-pullman">Pullman</a>
+    <a href="#rsvp" data-i18n="nav-rsvp">RSVP</a>
+    <a href="#regalo" data-i18n="nav-regalo">Regalo</a>
+    <a href="#contatti" data-i18n="nav-contatti">Contatti</a>
+    <a href="#sposi" data-i18n="nav-storia">Noi</a>
+  </nav>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Lingua / Language">
+      <button type="button" data-lang="it" aria-pressed="true">IT</button><span>|</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-img"></div>
+  <div class="hero-txt">
+    <p class="kicker" data-i18n="hero-kicker">Si parte per il viaggio più bello</p>
+    <h1><span>Luca</span> <i>&amp;</i> <span>Claudia</span></h1>
+    <p class="date" data-i18n="hero-date">6 · giugno · 2027</p>
+    <p class="where" data-i18n="hero-where">Roma · Fonte Nuova</p>
+    <a class="btn" href="#rsvp" data-i18n="hero-btn">Conferma la tua presenza</a>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown">
+  <div class="leaf l"></div><div class="leaf r"></div>
+  <p class="kicker light" data-i18n="cd-title">Decollo tra</p>
+  <div class="cd" id="cd" aria-live="off">
+    <div><b id="cd-d">--</b><span data-i18n="cd-days">giorni</span></div>
+    <div><b id="cd-h">--</b><span data-i18n="cd-hours">ore</span></div>
+    <div><b id="cd-m">--</b><span data-i18n="cd-min">minuti</span></div>
+    <div><b id="cd-s">--</b><span data-i18n="cd-sec">secondi</span></div>
+  </div>
+  <p class="cal-label" data-i18n="cd-cal">Salva la data nel calendario</p>
+  <div class="btns cal-btns">
+    <a class="btn ghost" id="gcal" target="_blank" rel="noopener" href="#" data-i18n="cd-gcal">Google Calendar</a>
+    <button class="btn ghost" id="ics" data-i18n="cd-ics">Apple / Outlook</button>
+  </div>
+</section>
+
+<!-- BENVENUTO + CARTA D'IMBARCO -->
+<section class="sec welcome reveal">
+  <div class="wrap two photo-left">
+    <figure class="photo-tall"><img loading="lazy" src="assets/img/abbraccio-verticale.jpg" alt="Luca e Claudia si abbracciano"></figure>
+    <div>
+      <p class="kicker" data-i18n="w-kicker">Benvenuti a bordo</p>
+      <h2 data-i18n="w-h2">Non vediamo l'ora di festeggiare con te</h2>
+      <p data-i18n="w-p">Per noi il regalo più bello è avere accanto le persone che amiamo. Qui trovi tutto quello che serve per arrivare, mangiare, ballare e (soprattutto) divertirti con noi. Allacciati la cintura!</p>
+      <div class="ticket" aria-label="Boarding pass">
+        <div class="ticket-top"><span data-i18n="t-title">Carta d'imbarco</span><span class="plane">✈</span></div>
+        <div class="ticket-body">
+          <div class="route"><div><small data-i18n="t-from">Da</small><b data-i18n="t-rome">Roma</b><em data-i18n="t-church">Chiesa</em></div><div class="line"></div><div><small data-i18n="t-to">A</small><b>Fonte Nuova</b><em data-i18n="t-villa">Villa</em></div></div>
+          <div class="grid3"><div><small data-i18n="t-date">Data</small><b data-i18n="t-datev">06 GIU 2027</b></div><div><small data-i18n="t-board">Imbarco</small><b>11:00</b></div><div><small data-i18n="t-pax">Passeggeri</small><b data-i18n="t-you">Tu!</b></div></div>
+        </div>
+        <div class="ticket-bar"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMMA -->
+<section class="sec cream reveal" id="programma">
+  <div class="wrap narrow">
+    <h2 class="center" data-i18n="p-h2">Programma del giorno</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<figure class="band reveal"><img loading="lazy" src="assets/img/ombrello-spalle.jpg" alt="Luca e Claudia sotto l'ombrello, vicino al Tevere"></figure>
+
+<!-- INFO + MAPPE -->
+<section class="sec reveal" id="info">
+  <div class="wrap">
+    <p class="kicker center" data-i18n="i-kicker">Destinazioni</p>
+    <h2 class="center" data-i18n="i-h2">Info utili e come arrivare</h2>
+    <div class="places">
+      <article class="place" id="place-1"></article>
+      <article class="place" id="place-2"></article>
+    </div>
+    <div class="tips">
+      <div><h3 data-i18n="i-car-h">In auto</h3><p data-i18n="i-car-p">Per il ricevimento imposta sul navigatore <b>Villa Fonte Nuova</b>. Troverai parcheggio direttamente in villa.</p></div>
+      <div><h3 data-i18n="i-bus-h">In pullman</h3><p data-i18n="i-bus-p">Da Raiano abbiamo organizzato un pullman. Trovi tutti i dettagli e come prenotare il tuo posto nella sezione <a href="#pullman">Pullman</a>.</p></div>
+      <div class="tip-wide"><h3 data-i18n="i-park-h">Parcheggi vicino alla chiesa</h3><p data-i18n="i-park-p">Il 6 giugno è domenica: di norma i varchi della ZTL Centro Storico sono spenti e le strisce blu sono gratuite. Cerca posto nelle strade intorno a Piazza Bocca della Verità e Via dei Cerchi, a pochi minuti a piedi dalla chiesa. Controlla sempre i cartelli sul posto: in caso di eventi le regole possono cambiare. <a href="arrivare.html">Tutti i dettagli e i parcheggi →</a></p></div>
+      <div class="tip-wide dress"><h3 data-i18n="i-dress-h">Dress code</h3><p data-i18n="i-dress-p">Elegante ma comodo: si balla! Se ti va di ispirarti, questa è la palette dei nostri colori. È solo un'indicazione, non un obbligo: vieni come ti fa sentire bene.</p>
+        <ul class="palette" id="palette" aria-label="Palette"></ul>
+      </div>
+    </div>
+
+    <div class="more-links">
+      <a class="more" href="chiesa.html"><small data-i18n="ml1-k">Pagina</small><b data-i18n="ml1-t">La chiesa</b><span data-i18n="ml1-d">Storia di Sant'Eligio dei Ferrari</span></a>
+      <a class="more" href="cosa-vedere.html"><small data-i18n="ml2-k">Pagina</small><b data-i18n="ml2-t">Cosa vedere vicino</b><span data-i18n="ml2-d">Per chi arriva prima o si ferma dopo</span></a>
+      <a class="more" href="arrivare.html"><small data-i18n="ml3-k">Pagina</small><b data-i18n="ml3-t">Arrivare e parcheggiare</b><span data-i18n="ml3-d">ZTL, strisce blu e consigli</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PULLMAN -->
+<section class="sec green reveal" id="pullman">
+  <div class="wrap narrow center">
+    <figure class="photo-card tilt-l"><img loading="lazy" src="assets/img/passeggiata-inclinata.jpg" alt="Luca e Claudia passeggiano mano nella mano"></figure>
+    <h2 data-i18n="b-h2">Per chi arriva da Raiano</h2>
+    <p data-i18n="b-p">Abbiamo riservato un pullman organizzato per accompagnarti alla cerimonia e al ricevimento, così da garantirti il massimo comfort e poter festeggiare tutti insieme senza pensieri.</p>
+    <p class="big"><span data-i18n="b-dep">Partenza da Raiano:</span> <b id="pullman-ora"></b></p>
+    <p class="small" id="pullman-nota"></p>
+    <p class="small" data-i18n="b-small">Serve la prenotazione: ci aiuta a organizzare i posti.</p>
+    <div class="btns">
+      <a class="btn light" href="#rsvp" id="pullman-yes" data-i18n="b-yes">Sì, mi serve il pullman</a>
+      <a class="btn ghost-l" href="#rsvp" id="pullman-no" data-i18n="b-no">No, vengo in autonomia</a>
+    </div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="sec reveal" id="rsvp">
+  <div class="wrap narrow">
+    <p class="kicker center" data-i18n="r-kicker">Il tuo biglietto</p>
+    <h2 class="center" data-i18n="r-h2">Conferma la tua presenza</h2>
+    <p class="center lead" id="rsvp-lead"></p>
+    <div class="form-card" id="rsvp-box"></div>
+  </div>
+</section>
+
+<!-- REGALO -->
+<section class="sec cream reveal" id="regalo">
+  <div class="wrap two photo-right">
+    <div class="center">
+      <div class="icon-gift" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="26" width="44" height="30" rx="2"/><rect x="6" y="18" width="52" height="8" rx="2"/><path d="M32 18v38M32 18c-6-10-18-8-14 0M32 18c6-10 18-8 14 0"/></svg>
+      </div>
+      <h2 data-i18n="g-h2">Un pensiero per noi</h2>
+      <p data-i18n="g-p">Il regalo più bello sarà condividere con te questo giorno speciale. Se desideri accompagnarci anche nel nostro prossimo viaggio insieme:</p>
+      <div class="iban" id="iban-box">
+        <small>IBAN</small>
+        <b id="iban"></b>
+        <small id="iban-holder"><span data-i18n="g-holder">Intestato a:</span> <span id="intestato"></span></small>
+        <button class="btn small-btn" id="copy-iban" data-i18n="g-copy">Copia IBAN</button>
+      </div>
+    </div>
+    <figure class="photo-card tilt-r"><img loading="lazy" src="assets/img/abbraccio-anello.jpg" alt="Un abbraccio con l'anello"></figure>
+  </div>
+</section>
+
+<!-- CONTATTI -->
+<section class="sec reveal" id="contatti">
+  <div class="wrap narrow center">
+    <p class="kicker" data-i18n="c-kicker">Dubbi? Domande? Panico?</p>
+    <h2 data-i18n="c-h2">Scrivici</h2>
+    <p data-i18n="c-p">Siamo raggiungibili su WhatsApp per qualsiasi cosa: orari, allergie, pullman, emergenze emotive.</p>
+    <div class="contacts" id="contacts"></div>
+  </div>
+</section>
+
+<!-- CONOSCIAMO GLI SPOSI -->
+<section class="sec cream reveal" id="sposi">
+  <div class="wrap">
+    <p class="kicker center" data-i18n="sp-kicker">Per chi non ci conosce ancora</p>
+    <h2 class="center" data-i18n="sp-h2">Conosciamo gli sposi</h2>
+    <div class="sposi">
+      <article class="persona">
+        <img loading="lazy" src="assets/img/claudia.jpg" alt="Claudia">
+        <h3>Claudia</h3>
+        <p class="tags" data-i18n="cl-tags">Nata a Roma · Pesci</p>
+        <p data-i18n="cl-p">Dietro la sua corazza si nasconde una ragazza sensibile, che raggiunge sempre i suoi obiettivi. Lavora come Content Specialist, ama cucinare per gli altri e ballare.</p>
+      </article>
+      <article class="persona">
+        <img loading="lazy" src="assets/img/luca.jpg" alt="Luca">
+        <h3>Luca</h3>
+        <p class="tags" data-i18n="lu-tags">Nato a Pescara, di Raiano · Sagittario</p>
+        <p data-i18n="lu-p">Testardo come il più duro degli orsi abruzzesi, ma sotto sotto è un ragazzo timido, sensibile e pieno d'amore. Fa il consulente di viaggi, e la sua vera passione è lo sport: la sua amata Inter e la Formula 1.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STORIA -->
+<section class="sec reveal" id="storia">
+  <div class="wrap">
+    <p class="kicker center" data-i18n="s-kicker">Qualcosa di noi</p>
+    <h2 class="center" data-i18n="s-h2">Il nostro viaggio</h2>
+    <p class="center lead" data-i18n="s-lead">Due persone, tante avventure e una sola direzione. Ecco le tappe principali.</p>
+    <div class="story">
+      <figure class="photo-card tilt-l"><img loading="lazy" src="assets/img/sollevata.jpg" alt="Luca solleva Claudia"></figure>
+      <ol class="steps">
+        <li class="step"><span>2016</span><div><h3 data-i18n="s1-h">Il decollo</h3><p data-i18n="s1-p">Ci conosciamo all'Università di Tor Vergata, a Roma, alla facoltà di Scienze del Turismo. Sui banchi, ma con la testa già in viaggio.</p></div></li>
+        <li class="step"><span>2017</span><div><h3 data-i18n="s2-h">Il primo biglietto</h3><p data-i18n="s2-p">Il piano di Luca per conquistare Claudia: scriverle fino all'una di notte, così che lei il giorno dopo rispondesse e la conversazione potesse continuare. Ha funzionato: il 1° gennaio 2017 ci fidanziamo.</p></div></li>
+        <li class="step"><span>5</span><div><h3 data-i18n="s3-h">Cinque anni sui libri</h3><p data-i18n="s3-p">Studiamo insieme per cinque anni. E nel frattempo ci prendiamo gusto a viaggiare.</p></div></li>
+        <li class="step"><span>✈</span><div><h3 data-i18n="s4-h">Le prime tappe</h3><p data-i18n="s4-p">Il primo viaggio insieme è Malaga. Poi arrivano le Mauritius, e tante altre mete.</p></div></li>
+        <li class="step"><span>NY</span><div><h3 data-i18n="s5-h">New York</h3><p data-i18n="s5-p">Un posto che resterà sempre nel cuore: è lì che è arrivata la proposta.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- CASE DOVE CI PREPARIAMO -->
+<section class="sec cream reveal" id="preparazione">
+  <div class="wrap narrow center">
+    <p class="kicker" data-i18n="v-kicker">Aspettando il sì</p>
+    <h2 data-i18n="v-h2">Vieni a trovarci mentre ci prepariamo</h2>
+    <p data-i18n="v-p">Se ti va di passare a salutarci prima di andare in chiesa, ci farà un grande piacere! Avvisaci con un po' di anticipo: scrivici su WhatsApp e ti diamo indirizzo e orario.</p>
+    <div class="btns" id="visit-btns"></div>
+  </div>
+</section>
+
+<figure class="band band-end reveal"><img loading="lazy" src="assets/img/passeggiata-bn.jpg" alt="Luca e Claudia ridono lungo il fiume"><figcaption data-i18n="end-cap">Ci vediamo il 6 giugno</figcaption></figure>
+
+<!-- METEO (nascosto finché non serve) -->
+<section class="sec cream" id="meteo" hidden>
+  <div class="wrap narrow center">
+    <p class="kicker" data-i18n="m-kicker">Previsioni di viaggio</p>
+    <h2 data-i18n="m-h2">Il meteo delle nozze</h2>
+    <div id="meteo-box"></div>
+  </div>
+</section>
+
+<footer>
+  <p class="script">Luca <i>&amp;</i> Claudia</p>
+  <p data-i18n="foot">6 giugno 2027 · Grazie di essere a bordo con noi</p>
+</footer>
+
+<script src="content.js"></script>
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
